@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harsh & Divya | Sangeet &amp; Engagement</title>
+<meta name="description" content="Harsh & Divya invite you to their Sangeet & Engagement, 16th August 2026, L'Elegant Hotel & Banquets (Ace Manor), Ghaziabad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Great+Vibes&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --maroon: #5c0f1e;
+    --maroon-deep: #3e0a14;
+    --gold: #c9a24a;
+    --gold-light: #e6cd8a;
+    --cream: #fbf3e6;
+    --blush: #f1e0c4;
+    --ink: #2b2118;
+  }
+
+  *{ box-sizing: border-box; margin:0; padding:0; }
+
+  html{ scroll-behavior: smooth; }
+
+  body{
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    overflow-x: hidden;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+  }
+
+  a{ color: inherit; }
+
+  .eyebrow{
+    font-family: 'Jost', sans-serif;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    font-size: 0.72rem;
+    font-weight: 500;
+  }
+
+  /* ---------- ORNAMENT ---------- */
+  .corner-ornament{
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    opacity: 0.85;
+    z-index: 1;
+  }
+  .corner-ornament.tl{ top: 18px; left: 18px; }
+  .corner-ornament.tr{ top: 18px; right: 18px; transform: scaleX(-1); }
+  .corner-ornament.bl{ bottom: 18px; left: 18px; transform: scaleY(-1); }
+  .corner-ornament.br{ bottom: 18px; right: 18px; transform: scale(-1,-1); }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position: relative;
+    min-height: 100svh;
+    background: radial-gradient(120% 90% at 50% 0%, #6f1424 0%, var(--maroon) 45%, var(--maroon-deep) 100%);
+    color: var(--cream);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1.5rem;
+    text-align: center;
+    overflow: hidden;
+  }
+
+  .hero-inner{
+    position: relative;
+    z-index: 2;
+    max-width: 640px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.1rem;
+  }
+
+  .ring-motif{
+    width: 132px;
+    height: 132px;
+    margin-bottom: 0.4rem;
+    animation: spin-slow 40s linear infinite;
+  }
+  @keyframes spin-slow{ to{ transform: rotate(360deg); } }
+
+  .hero .eyebrow{ color: var(--gold-light); }
+
+  .hero-names{
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(3.2rem, 11vw, 6rem);
+    line-height: 1.05;
+    color: var(--gold-light);
+    text-shadow: 0 2px 18px rgba(0,0,0,0.35);
+  }
+
+  .hero-sub{
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: clamp(1.1rem, 3vw, 1.4rem);
+    color: var(--blush);
+    letter-spacing: 0.02em;
+  }
+
+  .hero-divider{
+    width: 90px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 0.3rem 0;
+  }
+
+  .hero-date{
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.3rem, 4vw, 1.7rem);
+    letter-spacing: 0.08em;
+    color: var(--cream);
+  }
+
+  .hero-event-tag{
+    font-family: 'Jost', sans-serif;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    font-size: 0.78rem;
+    color: var(--gold-light);
+    border-top: 1px solid rgba(230,205,138,0.4);
+    border-bottom: 1px solid rgba(230,205,138,0.4);
+    padding: 0.55rem 1.2rem;
+  }
+
+  /* countdown */
+  .countdown{
+    display: flex;
+    gap: 0.9rem;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .countdown .unit{
+    min-width: 68px;
+    padding: 0.7rem 0.4rem 0.55rem;
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    background: rgba(0,0,0,0.15);
+  }
+  .countdown .num{
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.7rem;
+    font-weight: 600;
+    color: var(--gold-light);
+    display: block;
+    line-height: 1;
+  }
+  .countdown .lbl{
+    font-size: 0.6rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--blush);
+    display: block;
+    margin-top: 0.3rem;
+  }
+
+  .scroll-cue{
+    margin-top: 1.6rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    opacity: 0.8;
+    animation: bob 2.4s ease-in-out infinite;
+  }
+  @keyframes bob{
+    0%,100%{ transform: translateY(0); }
+    50%{ transform: translateY(6px); }
+  }
+
+  /* ---------- SECTION LABELS ---------- */
+  .section{
+    padding: 5rem 1.5rem;
+    position: relative;
+  }
+  .section-title{
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: clamp(2rem, 5vw, 2.7rem);
+    text-align: center;
+    color: var(--maroon);
+    margin: 0.4rem 0 0.2rem;
+  }
+  .section-eyebrow{
+    text-align: center;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 0.4rem;
+  }
+  .section-flourish{
+    display: block;
+    margin: 0 auto 2.6rem;
+    width: 120px;
+    height: auto;
+    opacity: 0.9;
+  }
+
+  /* ---------- EVENT CARD ---------- */
+  .event-wrap{
+    max-width: 560px;
+    margin: 0 auto;
+  }
+  .event-card{
+    position: relative;
+    background: var(--blush);
+    border: 1px solid var(--gold);
+    border-radius: 10px;
+    padding: 2.6rem 2rem 2.4rem;
+    text-align: center;
+    box-shadow: 0 18px 40px -20px rgba(92, 15, 30, 0.35);
+  }
+  .event-card::before,
+  .event-card::after{
+    content: "";
+    position: absolute;
+    width: 34px;
+    height: 34px;
+    border: 1px solid var(--gold);
+  }
+  .event-card::before{ top: -1px; left: -1px; border-right: none; border-bottom: none; border-top-left-radius: 10px; }
+  .event-card::after{ bottom: -1px; right: -1px; border-left: none; border-top: none; border-bottom-right-radius: 10px; }
+
+  .event-icon{
+    width: 56px;
+    height: 56px;
+    margin: 0 auto 1rem;
+    color: var(--maroon);
+  }
+  .event-name{
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: clamp(1.6rem, 4.4vw, 2.05rem);
+    color: var(--maroon);
+    margin-bottom: 0.35rem;
+  }
+  .event-name .amp{
+    color: var(--gold);
+    font-style: italic;
+    padding: 0 0.15rem;
+  }
+  .event-meta{
+    font-size: 0.95rem;
+    letter-spacing: 0.03em;
+    color: var(--ink);
+    margin: 0.15rem 0;
+  }
+  .event-meta.strong{
+    font-weight: 500;
+    font-size: 1.05rem;
+    color: var(--maroon);
+  }
+  .event-divider{
+    width: 60px;
+    height: 1px;
+    background: var(--gold);
+    margin: 1rem auto;
+    opacity: 0.7;
+  }
+
+  /* ---------- VENUE SECTION ---------- */
+  .venue-section{
+    background: linear-gradient(180deg, var(--maroon-deep), var(--maroon));
+    color: var(--cream);
+  }
+  .venue-section .section-title{ color: var(--gold-light); }
+  .venue-section .section-eyebrow{ color: var(--gold-light); }
+
+  .venue-wrap{
+    max-width: 640px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .venue-name{
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: clamp(1.4rem, 4vw, 1.8rem);
+    color: var(--gold-light);
+    margin-bottom: 0.5rem;
+  }
+  .venue-address{
+    font-size: 0.98rem;
+    line-height: 1.6;
+    color: var(--blush);
+    max-width: 460px;
+    margin: 0 auto 1.6rem;
+  }
+
+  .map-frame{
+    border: 1px solid var(--gold);
+    border-radius: 8px;
+    overflow: hidden;
+    width: 100%;
+    aspect-ratio: 16/10;
+    margin-bottom: 1.6rem;
+  }
+  .map-frame iframe{
+    width: 100%;
+    height: 100%;
+    border: 0;
+    filter: grayscale(0.15) sepia(0.12);
+  }
+
+  .directions-btn{
+    display: inline-block;
+    text-decoration: none;
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    padding: 0.85rem 1.8rem;
+    border-radius: 3px;
+    transition: background 0.25s ease, color 0.25s ease;
+  }
+  .directions-btn:hover{
+    background: var(--gold);
+    color: var(--maroon-deep);
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    background: var(--cream);
+    text-align: center;
+    padding: 3.4rem 1.5rem 2.6rem;
+  }
+  .footer-names{
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(1.8rem, 5vw, 2.4rem);
+    color: var(--maroon);
+  }
+  .footer-note{
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    color: #7a6a55;
+    margin-top: 0.5rem;
+    font-size: 0.95rem;
+  }
+
+  @media (max-width: 480px){
+    .corner-ornament{ width: 84px; height: 84px; }
+    .countdown{ gap: 0.55rem; }
+    .countdown .unit{ min-width: 58px; padding: 0.55rem 0.3rem 0.45rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <svg class="corner-ornament tl" viewBox="0 0 130 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M4 4 C 30 4, 40 20, 40 40 C 40 60, 25 70, 4 70" stroke="#c9a24a" stroke-width="1.2"/>
+    <path d="M4 4 C 4 30, 20 40, 40 40 C 60 40, 70 25, 70 4" stroke="#c9a24a" stroke-width="1.2"/>
+    <circle cx="40" cy="40" r="4" fill="#c9a24a"/>
+    <circle cx="14" cy="14" r="2" fill="#e6cd8a"/>
+  </svg>
+  <svg class="corner-ornament tr" viewBox="0 0 130 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M4 4 C 30 4, 40 20, 40 40 C 40 60, 25 70, 4 70" stroke="#c9a24a" stroke-width="1.2"/>
+    <path d="M4 4 C 4 30, 20 40, 40 40 C 60 40, 70 25, 70 4" stroke="#c9a24a" stroke-width="1.2"/>
+    <circle cx="40" cy="40" r="4" fill="#c9a24a"/>
+    <circle cx="14" cy="14" r="2" fill="#e6cd8a"/>
+  </svg>
+  <svg class="corner-ornament bl" viewBox="0 0 130 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M4 4 C 30 4, 40 20, 40 40 C 40 60, 25 70, 4 70" stroke="#c9a24a" stroke-width="1.2"/>
+    <path d="M4 4 C 4 30, 20 40, 40 40 C 60 40, 70 25, 70 4" stroke="#c9a24a" stroke-width="1.2"/>
+    <circle cx="40" cy="40" r="4" fill="#c9a24a"/>
+    <circle cx="14" cy="14" r="2" fill="#e6cd8a"/>
+  </svg>
+  <svg class="corner-ornament br" viewBox="0 0 130 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M4 4 C 30 4, 40 20, 40 40 C 40 60, 25 70, 4 70" stroke="#c9a24a" stroke-width="1.2"/>
+    <path d="M4 4 C 4 30, 20 40, 40 40 C 60 40, 70 25, 70 4" stroke="#c9a24a" stroke-width="1.2"/>
+    <circle cx="40" cy="40" r="4" fill="#c9a24a"/>
+    <circle cx="14" cy="14" r="2" fill="#e6cd8a"/>
+  </svg>
+
+  <div class="hero-inner">
+    <svg class="ring-motif" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="46" stroke="#c9a24a" stroke-width="0.6" stroke-dasharray="2 4"/>
+      <circle cx="50" cy="50" r="36" stroke="#e6cd8a" stroke-width="0.8"/>
+      <circle cx="50" cy="30" r="4" fill="#c9a24a"/>
+      <circle cx="50" cy="70" r="4" fill="#c9a24a"/>
+      <circle cx="30" cy="50" r="4" fill="#c9a24a"/>
+      <circle cx="70" cy="50" r="4" fill="#c9a24a"/>
+    </svg>
+
+    <span class="eyebrow">Together With Their Families</span>
+    <h1 class="hero-names">Harsh &amp; Divya</h1>
+    <p class="hero-sub">request the pleasure of your company</p>
+
+    <div class="hero-divider"></div>
+
+    <p class="hero-event-tag">Sangeet &amp; Engagement</p>
+    <p class="hero-date">Sunday · 16th August 2026</p>
+
+    <div class="countdown" id="countdown" aria-live="polite">
+      <div class="unit"><span class="num" id="cd-days">00</span><span class="lbl">Days</span></div>
+      <div class="unit"><span class="num" id="cd-hours">00</span><span class="lbl">Hours</span></div>
+      <div class="unit"><span class="num" id="cd-mins">00</span><span class="lbl">Mins</span></div>
+      <div class="unit"><span class="num" id="cd-secs">00</span><span class="lbl">Secs</span></div>
+    </div>
+
+    <span class="scroll-cue">Scroll for details ▾</span>
+  </div>
+</section>
+
+<!-- ================= EVENT ================= -->
+<section class="section" id="event">
+  <span class="eyebrow section-eyebrow">The Celebration</span>
+  <h2 class="section-title">Details of the Evening</h2>
+  <svg class="section-flourish" viewBox="0 0 120 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <line x1="0" y1="12" x2="45" y2="12" stroke="#c9a24a" stroke-width="1"/>
+    <circle cx="60" cy="12" r="5" stroke="#c9a24a" stroke-width="1"/>
+    <line x1="75" y1="12" x2="120" y2="12" stroke="#c9a24a" stroke-width="1"/>
+  </svg>
+
+  <div class="event-wrap">
+    <div class="event-card">
+      <svg class="event-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20 30 L14 12 M44 30 L50 12" stroke="#5c0f1e" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M14 12 C 10 12, 8 16, 12 19 C 16 22, 22 20, 20 30" stroke="#5c0f1e" stroke-width="1.6" fill="none"/>
+        <path d="M50 12 C 54 12, 56 16, 52 19 C 48 22, 42 20, 44 30" stroke="#5c0f1e" stroke-width="1.6" fill="none"/>
+        <circle cx="20" cy="34" r="6" stroke="#c9a24a" stroke-width="1.6"/>
+        <circle cx="44" cy="34" r="6" stroke="#c9a24a" stroke-width="1.6"/>
+        <line x1="26" y1="34" x2="38" y2="34" stroke="#c9a24a" stroke-width="1.6"/>
+      </svg>
+
+      <h3 class="event-name">Sangeet <span class="amp">&amp;</span> Engagement</h3>
+      <div class="event-divider"></div>
+      <p class="event-meta strong">Sunday, 16th August 2026</p>
+      <p class="event-meta">Evening &middot; 6:00 PM onwards</p>
+      <p class="event-meta">L'Elegant Hotel &amp; Banquets (Ace Manor)</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VENUE ================= -->
+<section class="section venue-section" id="venue">
+  <span class="eyebrow section-eyebrow">Join Us At</span>
+  <h2 class="section-title">The Venue</h2>
+  <svg class="section-flourish" viewBox="0 0 120 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <line x1="0" y1="12" x2="45" y2="12" stroke="#e6cd8a" stroke-width="1"/>
+    <circle cx="60" cy="12" r="5" stroke="#e6cd8a" stroke-width="1"/>
+    <line x1="75" y1="12" x2="120" y2="12" stroke="#e6cd8a" stroke-width="1"/>
+  </svg>
+
+  <div class="venue-wrap">
+    <p class="venue-name">L'Elegant Hotel &amp; Banquets (Ace Manor)</p>
+    <p class="venue-address">
+      1/5, Maharajpur, Sahibabad Industrial Area Site 4,<br>
+      Sahibabad, Ghaziabad, Uttar Pradesh 201010
+    </p>
+
+    <div class="map-frame">
+      <iframe
+        src="https://www.google.com/maps?q=L%27Elegant%20Hotel%20%26%20Banquets%20Ace%20Manor%2C%201%2F5%2C%20Maharajpur%2C%20Sahibabad%20Industrial%20Area%20Site%204%2C%20Sahibabad%2C%20Ghaziabad%2C%20Uttar%20Pradesh%20201010&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Venue location map">
+      </iframe>
+    </div>
+
+    <a class="directions-btn"
+       href="https://www.google.com/maps/dir/?api=1&destination=L%27Elegant+Hotel+%26+Banquets+Ace+Manor%2C+1%2F5%2C+Maharajpur%2C+Sahibabad+Industrial+Area+Site+4%2C+Sahibabad%2C+Ghaziabad%2C+Uttar+Pradesh+201010"
+       target="_blank" rel="noopener">Get Directions</a>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <p class="footer-names">Harsh &amp; Divya</p>
+  <p class="footer-note">With love and joy, we can't wait to celebrate with you.</p>
+</footer>
+
+<script>
+  var target = new Date("2026-08-16T18:00:00+05:30").getTime();
+
+  function pad(n){ return String(n).padStart(2, "0"); }
+
+  function tick(){
+    var now = new Date().getTime();
+    var diff = target - now;
+
+    if(diff <= 0){
+      document.getElementById("cd-days").textContent = "00";
+      document.getElementById("cd-hours").textContent = "00";
+      document.getElementById("cd-mins").textContent = "00";
+      document.getElementById("cd-secs").textContent = "00";
+      return;
+    }
+
+    var days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    var hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    var mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+    var secs = Math.floor((diff % (1000 * 60)) / 1000);
+
+    document.getElementById("cd-days").textContent = pad(days);
+    document.getElementById("cd-hours").textContent = pad(hours);
+    document.getElementById("cd-mins").textContent = pad(mins);
+    document.getElementById("cd-secs").textContent = pad(secs);
+  }
+
+  tick();
+  setInterval(tick, 1000);
+</script>
+
+</body>
+</html>
